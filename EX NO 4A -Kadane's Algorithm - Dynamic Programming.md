@@ -1,6 +1,6 @@
 
 # EX 4A Kadane's Algorithm - Dynamic Programming. 
-## DATE: 23-10-2025
+## DATE: 01-09-2026
 ## AIM:
 To Write a Java program to solve the below problem using Kadane's Algorithm.
 
@@ -68,6 +68,6 @@ public class SolarEnergyMaximizer {
 The program successfully Implemented and the output is verified. 
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
